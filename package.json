@@ -1,0 +1,7 @@
+{
+    "name": "react-starter-template",
+    "dependencies": {
+        "react": "^18.0.0",
+        "json-server": "^0.17.0"
+    }
+}
